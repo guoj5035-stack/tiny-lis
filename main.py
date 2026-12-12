@@ -1,7 +1,7 @@
 import glob, bisect
-f=glob.glob('/i*/*')[0]
-w=open(f.replace('in', 'out'), 'w')
-for s in list(open(f))[2::2]:
- d=[]
- for x in map(int, s.split()):i=bisect.bisect(d, x-1);d[i:i+1]=x,
- print(len(d), file=w)
+d=glob.glob('/i*/*')[0]
+f=open(d.replace('in', 'out'), 'w')
+for x in list(open(d))[2::2]:
+ i=[]
+ for s in map(int, x.split()):w=bisect.bisect(i, s-1);i[w:w+1]=s,
+ print(len(i), file=f)
